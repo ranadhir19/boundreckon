@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boundreckon"
+version = "0.1.0"
+description = "An enforcement harness for coding agents: mechanical scope locks, acceptance gates, and graded run verdicts."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ranadhir Ghosh" }]
+dependencies = []
+
+[project.scripts]
+boundreckon = "boundreckon.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
